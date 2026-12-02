@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    min-height: 100vh;    
+
+    background-color: black;
+}
+
+.central {
+    background-color: rgb(90, 90, 90);
+    height: 500px;
+    width: 850px;
+
+    text-align: center;
+    padding-top: 100px;
+
+    border-radius: 11px;
+
+    border: 2px solid rgb(255, 255, 255);
+}
+
+#form{
+    
+}
