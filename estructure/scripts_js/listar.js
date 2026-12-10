@@ -3,7 +3,7 @@ API_BASE = "http://127.0.0.1:8000";
 (async function exibir(){
 
     try {
-        const busca_dados = await fetch(`${API_BASE}/buscar`)  
+        const busca_dados = await fetch(`${API_BASE}/buscarProdutos`)  
         const dados_json = await busca_dados.json()
 
         console.log("RESPOSTA HTTP: " + busca_dados.status)

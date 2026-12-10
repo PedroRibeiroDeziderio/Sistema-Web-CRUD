@@ -20,8 +20,7 @@ def ola():
 
 
 from connection.connection import busca_dados
-
-@app.get("/buscar")
+@app.get("/buscarProdutos")
 def busca():
     return busca_dados()
 
@@ -30,4 +29,3 @@ from functions.criarProd import criacao
 @app.post("/cadastrarProduto")
 def cadastrar_produto(dados: dict = Body(...)):
     return criacao(dados)
-
